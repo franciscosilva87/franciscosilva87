@@ -1,16 +1,31 @@
-## Hi there 👋
+## 👋 Olá! Bem-vindo ao meu GitHub
+**`Estudante de Programação FullStack`**
 
-<!--
-**franciscosilva87/franciscosilva87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me chamo Francisco Pereira da Silva, apaixonado por códigos e 
+Programação web, sempre trabalhando duro para aprender novas tecnologias e
+transformar ideias em aplicações que funcionam perfeitamente em cada momento do seu dia.
 
-Here are some ideas to get you started:
+Acredito que a programação trás inovação que transformam idéias em solução.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3>---### 🤖  Linguagens e Tecnologias</h3>
+
+<img 
+width="40px"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+<img 
+width="40px"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" />
+<img 
+width="40px"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+  
+<h3>## 🔗 Conecte-se Comigo</h3>
+Sempre aberto para debater sobre códigos e novas oportunidades!
+<br>
+- 💼 LinkedIn:<br>
+- 📧 Email: franciscosilva.dev@hotmail.com<br><br>
+
+![Franciscosilva87's GitHub stats](https://github-readme-stats.vercel.app/api?username=franciscosilva87&show_icons=true&theme=merko)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=franciscosilva87)](https://github.com/anuraghazra/github-readme-stats)
+
